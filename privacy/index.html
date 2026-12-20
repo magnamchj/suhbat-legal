@@ -41,7 +41,9 @@
 
 <h2>Ma’lumotlar qayerda va kim bilan</h2>
 <ul>
-<li>Ma’lumotlar Suhbat serverlarida saqlanadi va HTTPS orqali shifrlangan holda uzatiladi. Xabarlar uchidan-uchiga (end-to-end) shifrlanmaydi.</li>
+<li>Ma’lumotlar Suhbat serverlarida saqlanadi va HTTPS orqali shifrlangan holda uzatiladi.</li>
+<li>Xabarlar matni va chatga yuborilgan joylashuv serverimizdagi bazada ham shifrlangan holda (AES-256) saqlanadi. Shuning uchun bazaning yoki zaxira nusxaning o‘zidan ularni o‘qib bo‘lmaydi. Rasm, video, ovozli xabar va fayllar serverda bunday shifrlanmaydi.</li>
+<li>Bu uchidan-uchiga (end-to-end) shifrlash emas: kalit bizda turadi, shuning uchun server xabarlarni ocha oladi. Bu ularni sizga ko‘rsatish va shikoyatlarni ko‘rib chiqish uchun kerak.</li>
 <li>Biz ma’lumotlarni sotmaymiz va reklama uchun ishlatmaymiz. Ilovada reklama yo‘q.</li>
 <li>Faqat ilova ishlashi uchun quyidagi xizmatlar ishtirok etadi: Google Firebase (Android’da bildirishnomalar va SMS orqali kirish kodi: raqamingiz va kod), Apple (iPhone’da bildirishnomalar), SMS provayderlar (raqamingiz va kirish kodi), Google va Apple (ular orqali kirsangiz).</li>
 <li>Chatda joylashuv xaritasi ko‘rsatilganda u OpenFreeMap’dan yuklanadi; u IP manzilingiz va xaritaning shu qismini ko‘radi, lekin sizni kuzatmaydi. Batafsil: <a href="https://openfreemap.org/privacy/">OpenFreeMap maxfiylik siyosati</a>.</li>
@@ -86,7 +88,9 @@
 
 <h2>Где хранятся данные и кто их получает</h2>
 <ul>
-<li>Данные хранятся на серверах Suhbat и передаются в зашифрованном виде по HTTPS. Сквозного (end-to-end) шифрования сообщений нет.</li>
+<li>Данные хранятся на серверах Suhbat и передаются в зашифрованном виде по HTTPS.</li>
+<li>Текст сообщений и местоположение, отправленное в чат, хранятся в базе на нашем сервере тоже в зашифрованном виде (AES-256). Поэтому прочитать их из одной только копии базы или резервной копии нельзя. Фото, видео, голосовые сообщения и файлы на сервере так не шифруются.</li>
+<li>Это не сквозное (end-to-end) шифрование: ключ хранится у нас, поэтому сервер может открыть сообщения. Это нужно, чтобы показывать их вам и рассматривать жалобы.</li>
 <li>Мы не продаём данные и не используем их для рекламы. Рекламы в приложении нет.</li>
 <li>Только для работы приложения участвуют: Google Firebase (уведомления на Android и SMS-коды входа: ваш номер и код), Apple (уведомления на iPhone), SMS-провайдеры (ваш номер и код входа), Google и Apple (если вы входите через них).</li>
 <li>Когда в чате показывается карта с местоположением, она загружается из OpenFreeMap: он видит ваш IP-адрес и этот участок карты, но не отслеживает вас. Подробнее: <a href="https://openfreemap.org/privacy/">политика конфиденциальности OpenFreeMap</a>.</li>
@@ -131,7 +135,9 @@
 
 <h2>Where data is kept and who receives it</h2>
 <ul>
-<li>Data is stored on Suhbat's servers and sent encrypted over HTTPS. Messages are not end-to-end encrypted.</li>
+<li>Data is stored on Suhbat's servers and sent encrypted over HTTPS.</li>
+<li>The text of messages, and locations sent in a chat, are also stored encrypted (AES-256) in the database on our server. A copy of the database or a backup alone is therefore not enough to read them. Photos, videos, voice messages and files are not encrypted on the server in this way.</li>
+<li>This is not end-to-end encryption: we hold the key, so the server can open messages. It needs to do so to show them to you and to review reports.</li>
 <li>We do not sell data or use it for advertising. The app has no ads.</li>
 <li>Only to run the app: Google Firebase (notifications on Android, and sign-in codes by SMS: your number and the code), Apple (notifications on iPhone), SMS providers (your number and sign-in code), and Google and Apple (if you sign in with them).</li>
 <li>When a chat shows a location on a map, the map is loaded from OpenFreeMap, which sees your IP address and that part of the map, but does not track you. More: <a href="https://openfreemap.org/privacy/">OpenFreeMap's privacy policy</a>.</li>
