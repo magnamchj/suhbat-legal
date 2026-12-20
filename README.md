@@ -9,3 +9,8 @@ GitHub Pages from the `main` branch:
 
 Each page is in Uzbek, Russian and English. Change all three together, and the
 date at the top of the terms and the privacy policy.
+
+The app shows the terms and the privacy policy itself and has a copy of both, in
+`apps/mobile/assets/legal` of the Suhbat repository. After a change here, copy the
+two pages there. The app reads one `<section>` for each language, with `h2`, `p`,
+`ul` and `table` in it.
